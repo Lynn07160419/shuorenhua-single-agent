@@ -1,6 +1,8 @@
 # 说人话 · 单 Agent 修订版
 
-给 Codex 用的中文编辑技能，也能处理英文稿。一个 Agent 读稿、修改和复核。适合清理套话、理顺论文段落，或只标出读者容易读不懂的地方。
+一个入口处理起草、续写、润色、局部修订和审阅，中文为主，也支持英文。先读作者最新的手改、题意和前后文，再按读者需要选材。只想知道哪里有问题时，可以明确说“只审不改”。
+
+本地维护只改 [skills/shuorenhua](skills/shuorenhua/SKILL.md) 这一份。多个客户端可以分别链接到这个子目录。请保留源码目录的位置，避免链接失效。申请与评语见[按场合写作](skills/shuorenhua/references/writing-context.md)，去套话可查[中文表达对照](skills/shuorenhua/references/chinese-examples.md)，完整[语言审阅](skills/shuorenhua/references/review/review-language-expression.md)和[防御性表达识别](skills/shuorenhua/references/review/identify-defensive-writing.md)按需使用。
 
 **拿掉这半句，读者会少知道什么？** 这是本版改稿时先问的问题。
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "说人话"
+  short_description: "按你的手改和上下文起草与润色，也能只续一句、换案例或完整审稿"
+  default_prompt: "请用 $shuorenhua 结合我的偏好、最新手改和前后文，按实际读者和用途写好这一段。"
